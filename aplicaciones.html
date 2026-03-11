@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Aplicaciones | L&E Ladrillos Ecológicos</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#14532d;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin:12px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:#166534;
+color:white;
+padding:120px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:45px;
+}
+
+section{
+padding:70px 10%;
+}
+
+.titulo{
+text-align:center;
+margin-bottom:40px;
+}
+
+.botones{
+display:flex;
+flex-wrap:wrap;
+gap:15px;
+justify-content:center;
+margin-bottom:40px;
+}
+
+.botones button{
+padding:12px 22px;
+border:none;
+background:#22c55e;
+color:white;
+border-radius:6px;
+cursor:pointer;
+font-size:15px;
+}
+
+.info{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+line-height:1.7;
+}
+
+footer{
+background:#14532d;
+color:white;
+padding:50px 10%;
+margin-top:60px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">L&E</div>
+
+<nav>
+
+<a href="index.html">Inicio</a>
+<a href="empresa.html">Empresa</a>
+<a href="productos.html">Productos</a>
+<a href="aplicaciones.html">Aplicaciones</a>
+<a href="proceso.html">Proceso</a>
+<a href="impacto.html">Impacto</a>
+<a href="equipo.html">Equipo</a>
+<a href="contacto.html">Contacto</a>
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Aplicaciones de nuestros ladrillos</h1>
+
+<p>Soluciones ecológicas para diferentes proyectos de construcción</p>
+
+</section>
+
+<section>
+
+<div class="titulo">
+
+<h2>¿Dónde se pueden utilizar?</h2>
+
+</div>
+
+<div class="botones">
+
+<button onclick="mostrar('viviendas')">
+Construcción de viviendas
+</button>
+
+<button onclick="mostrar('bardas')">
+Bardas y muros
+</button>
+
+<button onclick="mostrar('escuelas')">
+Proyectos escolares
+</button>
+
+<button onclick="mostrar('ecologica')">
+Construcción ecológica
+</button>
+
+</div>
+
+<div class="info" id="contenido">
+
+Selecciona una opción para conocer más sobre las aplicaciones
+de los ladrillos ecológicos.
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 L&E Ladrillos Ecológicos</p>
+
+</footer>
+
+<script>
+
+function mostrar(tipo){
+
+let texto=""
+
+if(tipo==="viviendas"){
+
+texto=`
+<h3>Construcción de viviendas</h3>
+
+<p>
+Los ladrillos ecológicos pueden utilizarse en la construcción de viviendas
+de interés social y construcciones ligeras. Gracias a su composición con
+plástico reciclado, permiten reducir el peso de las estructuras y mejorar
+el aislamiento térmico de las viviendas.
+</p>
+
+<p>
+Esto contribuye a construcciones más sostenibles y con menor impacto
+ambiental.
+</p>
+`
+
+}
+
+if(tipo==="bardas"){
+
+texto=`
+<h3>Bardas y muros divisorios</h3>
+
+<p>
+Uno de los usos más comunes de los ladrillos ecológicos es la construcción
+de bardas, muros divisorios y cercas perimetrales.
+</p>
+
+<p>
+Su resistencia es adecuada para este tipo de estructuras y permite
+realizar construcciones más económicas y sostenibles.
+</p>
+`
+
+}
+
+if(tipo==="escuelas"){
+
+texto=`
+<h3>Proyectos escolares</h3>
+
+<p>
+Los ladrillos ecológicos también pueden utilizarse en proyectos
+educativos relacionados con el reciclaje, la construcción sustentable
+y el cuidado del medio ambiente.
+</p>
+
+<p>
+Las escuelas pueden participar recolectando plástico PET que posteriormente
+puede ser reutilizado para fabricar nuevos materiales de construcción.
+</p>
+`
+
+}
+
+if(tipo==="ecologica"){
+
+texto=`
+<h3>Construcción ecológica</h3>
+
+<p>
+Los ladrillos fabricados con plástico reciclado forman parte de las
+tendencias de construcción sustentable. Su uso contribuye a la reducción
+de residuos plásticos y promueve el uso de materiales reciclados
+dentro del sector de la construcción.
+</p>
+
+<p>
+Este tipo de soluciones ayudan a avanzar hacia ciudades más sostenibles.
+</p>
+`
+
+}
+
+document.getElementById("contenido").innerHTML=texto
+
+}
+
+</script>
+
+</body>
+
+</html>

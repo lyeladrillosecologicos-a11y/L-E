@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Productos | L&E Ladrillos Ecológicos</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#14532d;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin:12px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:#166534;
+color:white;
+padding:120px 20px;
+text-align:center;
+}
+
+section{
+padding:60px 10%;
+}
+
+.productos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(320px,1fr));
+gap:30px;
+}
+
+.producto{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.producto:hover{
+transform:translateY(-8px);
+}
+
+.producto img{
+width:100%;
+border-radius:8px;
+margin-bottom:10px;
+}
+
+.precio{
+font-size:22px;
+font-weight:bold;
+color:#16a34a;
+}
+
+input{
+width:60px;
+padding:6px;
+margin-top:10px;
+}
+
+button{
+margin-top:10px;
+padding:10px 18px;
+border:none;
+background:#22c55e;
+color:white;
+border-radius:6px;
+cursor:pointer;
+}
+
+.ficha{
+margin-top:15px;
+background:#ecfdf5;
+padding:15px;
+border-radius:8px;
+}
+
+.carrito{
+background:white;
+padding:25px;
+margin-top:60px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.item{
+display:flex;
+justify-content:space-between;
+margin-bottom:8px;
+}
+
+.total{
+font-size:24px;
+font-weight:bold;
+margin-top:20px;
+}
+
+footer{
+background:#14532d;
+color:white;
+padding:50px 10%;
+margin-top:60px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">L&E</div>
+
+<nav>
+
+<a href="index.html">Inicio</a>
+<a href="empresa.html">Empresa</a>
+<a href="productos.html">Productos</a>
+<a href="aplicaciones.html">Aplicaciones</a>
+<a href="proceso.html">Proceso</a>
+<a href="impacto.html">Impacto</a>
+<a href="equipo.html">Equipo</a>
+<a href="contacto.html">Contacto</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>Nuestros Productos</h1>
+<p>Ladrillos ecológicos fabricados con plástico reciclado</p>
+
+</section>
+
+<section>
+
+<div class="productos">
+
+<!-- PRODUCTO 1 -->
+
+<div class="producto">
+
+<img src="ladrillo1.jpeg">
+
+<h2>Tabique ecológico</h2>
+
+<p class="precio">$6 MXN por pieza</p>
+
+Cantidad:
+<input type="number" id="cant1" value="1" min="1">
+
+<br>
+
+<button onclick="agregar('Ladrillo ecológico tipo bloque',6,'cant1')">
+Agregar al carrito
+</button>
+
+<div class="ficha">
+
+<strong>Ficha técnica</strong>
+
+<p><b>Dimensiones:</b> 24 × 11.5 × 7 cm</p>
+<p><b>Peso:</b> 2.5 – 3 kg</p>
+
+<p><b>Materiales:</b></p>
+
+<ul>
+<li>Cemento Portland</li>
+<li>Cal hidratada</li>
+<li>Arena fina</li>
+<li>Plástico PET reciclado triturado</li>
+<li>Agua</li>
+</ul>
+
+<p><b>Función de los materiales:</b></p>
+
+<ul>
+<li><b>Cemento:</b> proporciona resistencia estructural.</li>
+<li><b>Cal:</b> mejora la trabajabilidad y durabilidad.</li>
+<li><b>Arena fina:</b> aporta estabilidad al ladrillo.</li>
+<li><b>PET triturado:</b> reduce el peso y reutiliza plástico.</li>
+<li><b>Agua:</b> permite la hidratación del cemento.</li>
+</ul>
+
+</div>
+
+</div>
+
+
+<!-- PRODUCTO 2 -->
+
+<div class="producto">
+
+<img src="ladrillo2.jpeg">
+
+<h2>Bloque ecológico tipo block</h2>
+
+<p class="precio">$18 MXN por pieza</p>
+
+Cantidad:
+<input type="number" id="cant2" value="1" min="1">
+
+<br>
+
+<button onclick="agregar('Bloque ecológico tipo block',18,'cant2')">
+Agregar al carrito
+</button>
+
+<div class="ficha">
+
+<strong>Ficha técnica</strong>
+
+<p><b>Dimensiones:</b> 40 × 20 × 20 cm</p>
+<p><b>Peso:</b> 6 – 8 kg</p>
+
+<p><b>Materiales:</b></p>
+
+<ul>
+<li>Cemento Portland</li>
+<li>Cal hidratada</li>
+<li>Arena fina</li>
+<li>PET triturado reciclado</li>
+<li>Agua</li>
+</ul>
+
+<p><b>Propósito de la mezcla:</b></p>
+
+<p>
+Permite fabricar un bloque ecológico más ligero que el block de
+concreto tradicional, manteniendo una resistencia adecuada para
+muros divisorios, bardas y construcciones ligeras.
+</p>
+
+</div>
+
+</div>
+
+
+<!-- PRODUCTO 3 -->
+
+<div class="producto">
+
+<img src="ladrillo3.jpeg">
+
+<h2>Ladrillo ecológico</h2>
+
+<p class="precio">$6 MXN aprox</p>
+
+<div class="ficha">
+
+<strong>Materiales</strong>
+
+<ul>
+<li>Arcilla</li>
+<li>Arena fina</li>
+<li>Agua</li>
+<li>PET triturado reciclado (pequeña proporción)</li>
+</ul>
+
+<strong>Proceso básico</strong>
+
+<ul>
+<li>Mezcla de arcilla, arena y agua.</li>
+<li>Incorporación de partículas de PET reciclado.</li>
+<li>Moldeado del ladrillo.</li>
+<li>Secado al aire.</li>
+<li>Cocción en horno.</li>
+</ul>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- CARRITO -->
+
+<div class="carrito">
+
+<h2>🛒 Carrito de compra</h2>
+
+<div id="lista"></div>
+
+<div class="total">
+Total: $<span id="total">0</span> MXN
+</div>
+
+<br>
+
+<button onclick="vaciar()">Vaciar carrito</button>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 L&E Ladrillos Ecológicos</p>
+
+</footer>
+
+<script>
+
+let carrito=[]
+let total=0
+
+function agregar(nombre,precio,idCantidad){
+
+let cantidad=document.getElementById(idCantidad).value
+
+cantidad=parseInt(cantidad)
+
+let subtotal=precio*cantidad
+
+carrito.push({
+nombre,
+precio,
+cantidad,
+subtotal
+})
+
+total+=subtotal
+
+mostrar()
+
+}
+
+function mostrar(){
+
+let lista=document.getElementById("lista")
+
+lista.innerHTML=""
+
+carrito.forEach(item=>{
+
+lista.innerHTML+=`
+
+<div class="item">
+
+<span>${item.nombre} x ${item.cantidad}</span>
+
+<span>$${item.subtotal}</span>
+
+</div>
+
+`
+
+})
+
+document.getElementById("total").innerText=total
+
+}
+
+function vaciar(){
+
+carrito=[]
+
+total=0
+
+mostrar()
+
+}
+
+</script>
+
+</body>
+
+</html>

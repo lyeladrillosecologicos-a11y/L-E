@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>L&E Ladrillos Ecológicos</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<style>
+
+body{
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+}
+
+header{
+background:#14532d;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+}
+
+nav a{
+color:white;
+margin:12px;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+background:linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+url("construccion.jpg");
+background-size:cover;
+color:white;
+padding:160px 20px;
+text-align:center;
+}
+
+.hero h1{
+font-size:55px;
+margin-bottom:10px;
+}
+
+.hero p{
+font-size:20px;
+max-width:700px;
+margin:auto;
+}
+
+.hero button{
+margin-top:25px;
+padding:12px 25px;
+border:none;
+background:#22c55e;
+color:white;
+font-size:16px;
+border-radius:6px;
+cursor:pointer;
+}
+
+section{
+padding:70px 10%;
+}
+
+.titulo{
+text-align:center;
+margin-bottom:40px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+text-align:center;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.card i{
+font-size:35px;
+color:#16a34a;
+margin-bottom:15px;
+}
+
+.info{
+background:#ecfdf5;
+border-left:6px solid #16a34a;
+padding:30px;
+margin-top:40px;
+}
+
+footer{
+background:#14532d;
+color:white;
+padding:50px 10%;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:40px;
+}
+
+footer a{
+color:white;
+text-decoration:none;
+}
+
+footer p{
+margin:8px 0;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<div class="logo">L&E</div>
+
+<nav>
+
+<a href="index.html">Inicio</a>
+<a href="empresa.html">Empresa</a>
+<a href="productos.html">Productos</a>
+<a href="aplicaciones.html">Aplicaciones</a>
+<a href="proceso.html">Proceso</a>
+<a href="impacto.html">Impacto</a>
+<a href="equipo.html">Equipo</a>
+<a href="contacto.html">Contacto</a>
+
+</nav>
+
+</header>
+
+<section class="hero">
+
+<h1>L&E Ladrillos Ecológicos</h1>
+
+<p>
+Innovación sustentable en materiales de construcción mediante el
+reciclaje de plástico PET, contribuyendo a la reducción de la contaminación
+ambiental y al desarrollo de soluciones de construcción más ecológicas.
+</p>
+
+<button onclick="location.href='productos.html'">Ver Productos</button>
+
+</section>
+
+<section>
+
+<div class="titulo">
+<h2>¿Qué es L&E?</h2>
+</div>
+
+<p>
+
+L&E es un proyecto empresarial enfocado en el desarrollo de ladrillos ecológicos
+fabricados a partir de plástico reciclado y arena. Este proyecto surge como
+respuesta a dos problemáticas actuales: la gran cantidad de residuos plásticos
+que contaminan el medio ambiente y la necesidad de materiales de construcción
+más económicos y sustentables.
+
+Nuestro objetivo es transformar residuos plásticos en un producto útil,
+resistente y con menor impacto ambiental, contribuyendo a la economía circular
+y promoviendo el reciclaje dentro de la comunidad.
+
+</p>
+
+</section>
+
+<section>
+
+<div class="titulo">
+<h2>Beneficios de nuestros ladrillos ecológicos</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<i class="fa-solid fa-recycle"></i>
+<h3>Ecológicos</h3>
+<p>
+Nuestros ladrillos reutilizan plástico PET que normalmente terminaría
+contaminando ríos, mares o basureros.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-hammer"></i>
+<h3>Resistentes</h3>
+<p>
+Presentan una buena resistencia para diferentes aplicaciones
+de construcción.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-coins"></i>
+<h3>Económicos</h3>
+<p>
+El uso de materiales reciclados permite reducir los costos
+de producción y ofrecer precios más accesibles.
+</p>
+</div>
+
+<div class="card">
+<i class="fa-solid fa-temperature-half"></i>
+<h3>Aislantes</h3>
+<p>
+Ayudan a mantener temperaturas interiores más estables
+dentro de las construcciones.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section>
+
+<div class="titulo">
+<h2>Nuestro compromiso ambiental</h2>
+</div>
+
+<div class="info">
+
+<p>
+
+Cada ladrillo producido representa una reducción en la cantidad
+de plástico que termina contaminando el medio ambiente.
+A través de este proyecto buscamos fomentar la reutilización
+de materiales y generar conciencia sobre la importancia
+del reciclaje dentro de la sociedad.
+
+</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-grid">
+
+<div>
+
+<h3>L&E Ladrillos Ecológicos</h3>
+
+<p>
+Empresa enfocada en una forma de crear materiales de construcción ecológicos
+a partir del reciclaje de plástico PET, contribuyendo a la reducción
+de residuos y al desarrollo de construcciones más sostenibles.
+</p>
+
+</div>
+
+<div>
+
+<h3>Contacto</h3>
+
+<p><i class="fa-solid fa-phone"></i> +52 5645800183</p>
+<p><i class="fa-solid fa-phone"></i> +52 5583902779</p>
+<p><i class="fa-solid fa-envelope"></i> lyeladrillosecologicos@gmail.com</p>
+<p><i class="fa-solid fa-location-dot"></i> Estado de México, México</p>
+
+</div>
+
+<div>
+
+<h3>Redes Sociales</h3>
+
+<p><i class="fa-brands fa-facebook"></i> <a href="#">Facebook</a></p>
+
+<p><i class="fa-brands fa-instagram"></i> <a href="#">Instagram</a></p>
+
+<p><i class="fa-brands fa-whatsapp"></i> <a href="#">WhatsApp</a></p>
+
+</div>
+
+<div>
+
+<h3>Información</h3>
+
+<p><a href="index.html">Inicio</a></p>
+<p><a href="empresa.html">Empresa</a></p>
+<p><a href="productos.html">Productos</a></p>
+<p><a href="aplicaciones.html">Aplicaciones</a></p>
+<p><a href="contacto.html">Contacto</a></p>
+
+</div>
+
+<div>
+
+<h3>Legal</h3>
+
+<p><a href="#">Términos y Condiciones</a></p>
+
+<p><a href="#">Política de Privacidad</a></p>
+
+<p style="margin-top:15px;font-size:14px">
+© 2026 L&E Ladrillos Ecológicos  
+Todos los derechos reservados
+</p>
+
+</div>
+
+</div>
+
+</footer>
+
+</body>
+
+</html>
